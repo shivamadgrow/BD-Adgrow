@@ -1,0 +1,4289 @@
+[
+  {
+    "_id": "6b1f9367abcfeb6bae874164",
+    "id": "crm-web-mumbai-cat-dental-aesthetic-smiles-dental-clinic-1797231463121",
+    "businessId": "web-mumbai-cat-dental-aesthetic-smiles-dental-clinic",
+    "business": {
+      "id": "web-mumbai-cat-dental-aesthetic-smiles-dental-clinic",
+      "audit": {
+        "auditDate": "2026-10-26",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via real directory/search lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Dental Studios",
+      "categoryId": "cat-dental",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "web_search_direct",
+      "formattedAddress": "Tagore Kunj Junction near Podar School, Santacruz West, Mumbai",
+      "hasOpeningHours": false,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-10-26",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Maharashtra",
+        "city": "Mumbai",
+        "lat": 19.076,
+        "lng": 72.8777
+      },
+      "name": "Aesthetic Smiles Dental Clinic",
+      "opportunities": [
+        {
+          "id": "opp-web-mumbai-cat-dental-aesthetic-smiles-dental-clinic-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during real lookup.",
+          "recommendedPitch": "Hi Aesthetic Smiles Dental Clinic Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91-9619955929",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 60,
+      "rating": 4.9,
+      "reviewCount": 176,
+      "score": {
+        "totalScore": 95,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 25,
+          "contactReachability": 15,
+          "marketRelevance": 15
+        },
+        "recommendation": "High priority target. Critical observable gap combined with verified contact info. Initiate direct outreach within 24 hours."
+      },
+      "sourceId": "aesthetic-smiles-dental-clinic",
+      "sourceProvider": "web_directory",
+      "website": null,
+      "websiteStatus": "verified_present",
+      "appEvidence": "Single-location dental clinic; not a multi-location chain, so app stores were not checked per instructions.",
+      "appStatus": "unlikely_not_checked",
+      "verificationEvidence": "WebSearch found aestheticsmilesindia.com cited in MarineTraffic/Trustpilot/magicpin listings; web-fetch of the live site confirmed exact match: footer 'Copyright 2020-2025 by Aesthetic Smiles Dental Clinic- Mumbai', India phone tel link '+91-9619955929' (exact match to record), and doctors 'Dr Urmil Arora' and 'Dr. Ritika Arora' both named. Contact page address is 'Santacruz W, Shalaka Building..., Juhu Tara Rd, near Santacruz, ... Santacruz (West), Mumbai' - same Santacruz West suburb as the record, though the specific 'Tagore Kunj Junction/Podar School' landmark was not mentioned on-site (site also has internal links referencing 'Khar West', a nearby area, for SEO).",
+      "verificationNotes": "Strong match on exact phone number and clinic name; minor address landmark discrepancy is likely just directory inconsistency.",
+      "verifiedAt": "2026-10-29T11:10:29.829Z",
+      "verifiedWebsiteStatus": "website_exists",
+      "verifiedWebsiteUrl": "https://www.aestheticsmilesindia.com/",
+      "websiteUrl": "https://www.aestheticsmilesindia.com/"
+    },
+    "stage": "qualified",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 95/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797231463121",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"qualified\".",
+        "date": "2026-12-14T06:57:43.121Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797231463121",
+        "title": "Conduct initial outreach using tailored Dental Studios pitch draft",
+        "dueDate": "2026-12-15",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-14T06:57:43.121Z",
+    "updatedAt": "2026-12-14T06:57:43.121Z"
+  },
+  {
+    "_id": "6b20d0632ec598c4e77ecfea",
+    "id": "crm-web-delhi-ncr-cat-opticians-eye-foursight-opticians-1797312611569",
+    "businessId": "web-delhi-ncr-cat-opticians-eye-foursight-opticians",
+    "business": {
+      "id": "web-delhi-ncr-cat-opticians-eye-foursight-opticians",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Opticians & Eye Care",
+      "categoryId": "cat-opticians-eye",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "J-35, Sector 18, near the Gurdwara, Noida, Uttar Pradesh 201301",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Foursight Opticians",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-opticians-eye-foursight-opticians-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Foursight Opticians Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 120 413 5858",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 77,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 17,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "foursight-opticians",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "WorldOrgs directory lists 'Foursight Opticians' at J-35 Sector 18, Noida with a 4.7 rating from 22 reviews and a confirmed phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 77/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312611569",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:11.569Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312611569",
+        "title": "Conduct initial outreach using tailored Opticians & Eye Care pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:11.569Z",
+    "updatedAt": "2026-12-15T05:30:11.569Z"
+  },
+  {
+    "_id": "6b20d0632ec598c4e77ecfeb",
+    "id": "crm-web-delhi-ncr-cat-opticians-eye-perfect-vision-eye-care-centre-and-optical-1797312611656",
+    "businessId": "web-delhi-ncr-cat-opticians-eye-perfect-vision-eye-care-centre-and-optical",
+    "business": {
+      "id": "web-delhi-ncr-cat-opticians-eye-perfect-vision-eye-care-centre-and-optical",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Opticians & Eye Care",
+      "categoryId": "cat-opticians-eye",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Chaudhary Market, Sector 93, Noida, Uttar Pradesh",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Perfect Vision Eye Care Centre And Optical",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-opticians-eye-perfect-vision-eye-care-centre-and-optical-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Perfect Vision Eye Care Centre And Optical Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80477 90656",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "perfect-vision-eye-care-centre-and-optical",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Perfect Vision Eye Care Centre And Optical' at Sector 93, Noida, owner Vineet Sharma, 7 years in business, with a working call-forwarding phone number. No business-owned website found across the listing or wider search.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312611656",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:11.656Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312611656",
+        "title": "Conduct initial outreach using tailored Opticians & Eye Care pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:11.656Z",
+    "updatedAt": "2026-12-15T05:30:11.656Z"
+  },
+  {
+    "_id": "6b20d0632ec598c4e77ecfec",
+    "id": "crm-web-delhi-ncr-cat-opticians-eye-k-s-optical-1797312611731",
+    "businessId": "web-delhi-ncr-cat-opticians-eye-k-s-optical",
+    "business": {
+      "id": "web-delhi-ncr-cat-opticians-eye-k-s-optical",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Opticians & Eye Care",
+      "categoryId": "cat-opticians-eye",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Shop 61, KB Complex, Greater Noida, Uttar Pradesh",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "K S Optical",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-opticians-eye-k-s-optical-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi K S Optical Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80475 43317",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "k-s-optical",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'K S Optical' in Greater Noida, owner Gulfam Saifi, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312611731",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:11.731Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312611731",
+        "title": "Conduct initial outreach using tailored Opticians & Eye Care pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:11.731Z",
+    "updatedAt": "2026-12-15T05:30:11.731Z"
+  },
+  {
+    "_id": "6b20d0632ec598c4e77ecfed",
+    "id": "crm-web-delhi-ncr-cat-opticians-eye-focal-point-1797312611804",
+    "businessId": "web-delhi-ncr-cat-opticians-eye-focal-point",
+    "business": {
+      "id": "web-delhi-ncr-cat-opticians-eye-focal-point",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Opticians & Eye Care",
+      "categoryId": "cat-opticians-eye",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Sunahri Market, Sector 27, near Sector 18 metro, Noida, Uttar Pradesh",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Focal Point",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-opticians-eye-focal-point-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Focal Point Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80478 52094",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "focal-point",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Focal Point' at Sunahri Market, Sector 27, Noida, proprietor Mohinder Chopra, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312611804",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:11.804Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312611804",
+        "title": "Conduct initial outreach using tailored Opticians & Eye Care pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:11.804Z",
+    "updatedAt": "2026-12-15T05:30:11.804Z"
+  },
+  {
+    "_id": "6b20d0632ec598c4e77ecfee",
+    "id": "crm-web-delhi-ncr-cat-opticians-eye-katyal-optics-1797312611898",
+    "businessId": "web-delhi-ncr-cat-opticians-eye-katyal-optics",
+    "business": {
+      "id": "web-delhi-ncr-cat-opticians-eye-katyal-optics",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Opticians & Eye Care",
+      "categoryId": "cat-opticians-eye",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "P-38, Shop No. 4, Sector 12, near Chaura More, Noida, Uttar Pradesh",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Katyal Optics",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-opticians-eye-katyal-optics-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Katyal Optics Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80438 15319",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "katyal-optics",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Katyal Optics' at Sector 12, Noida, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312611898",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:11.898Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312611898",
+        "title": "Conduct initial outreach using tailored Opticians & Eye Care pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:11.898Z",
+    "updatedAt": "2026-12-15T05:30:11.898Z"
+  },
+  {
+    "_id": "6b20d0632ec598c4e77ecfef",
+    "id": "crm-web-delhi-ncr-cat-physiotherapy-korec-physiocare-1797312611968",
+    "businessId": "web-delhi-ncr-cat-physiotherapy-korec-physiocare",
+    "business": {
+      "id": "web-delhi-ncr-cat-physiotherapy-korec-physiocare",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Physiotherapy Clinics",
+      "categoryId": "cat-physiotherapy",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Gurgaon, Gurugram, Haryana",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Korec Physiocare",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-physiotherapy-korec-physiocare-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Korec Physiocare Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80476 77134",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "korec-physiocare",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Korec Physiocare' in Gurgaon, owner Debanjan Mondal, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312611968",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:11.968Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312611968",
+        "title": "Conduct initial outreach using tailored Physiotherapy Clinics pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:11.968Z",
+    "updatedAt": "2026-12-15T05:30:11.968Z"
+  },
+  {
+    "_id": "6b20d0642ec598c4e77ecff0",
+    "id": "crm-web-delhi-ncr-cat-physiotherapy-physio-ergo-health-care-1797312612049",
+    "businessId": "web-delhi-ncr-cat-physiotherapy-physio-ergo-health-care",
+    "business": {
+      "id": "web-delhi-ncr-cat-physiotherapy-physio-ergo-health-care",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Physiotherapy Clinics",
+      "categoryId": "cat-physiotherapy",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Gurgaon, Gurugram, Haryana",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Physio Ergo Health Care",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-physiotherapy-physio-ergo-health-care-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Physio Ergo Health Care Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80438 14574",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "physio-ergo-health-care",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Physio Ergo Health Care' in Gurgaon, proprietor Deepankar Das, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312612049",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:12.049Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312612049",
+        "title": "Conduct initial outreach using tailored Physiotherapy Clinics pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:12.049Z",
+    "updatedAt": "2026-12-15T05:30:12.049Z"
+  },
+  {
+    "_id": "6b20d0642ec598c4e77ecff1",
+    "id": "crm-web-delhi-ncr-cat-physiotherapy-pal-physiotherapy-1797312612123",
+    "businessId": "web-delhi-ncr-cat-physiotherapy-pal-physiotherapy",
+    "business": {
+      "id": "web-delhi-ncr-cat-physiotherapy-pal-physiotherapy",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Physiotherapy Clinics",
+      "categoryId": "cat-physiotherapy",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Gurgaon, Gurugram, Haryana",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Pal Physiotherapy",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-physiotherapy-pal-physiotherapy-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Pal Physiotherapy Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80438 92878",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "pal-physiotherapy",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Pal Physiotherapy' in Gurgaon, proprietor Rajesh Pal, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312612123",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:12.123Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312612123",
+        "title": "Conduct initial outreach using tailored Physiotherapy Clinics pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:12.123Z",
+    "updatedAt": "2026-12-15T05:30:12.123Z"
+  },
+  {
+    "_id": "6b20d0642ec598c4e77ecff2",
+    "id": "crm-web-delhi-ncr-cat-dental-amar-dental-clinic-1797312612214",
+    "businessId": "web-delhi-ncr-cat-dental-amar-dental-clinic",
+    "business": {
+      "id": "web-delhi-ncr-cat-dental-amar-dental-clinic",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Dental Studios",
+      "categoryId": "cat-dental",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Near Samrat Bakery, Main Sohna Road, Badshahpur, Gurgaon, Haryana 122001",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Amar Dental Clinic",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-dental-amar-dental-clinic-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Amar Dental Clinic Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER via WhatClinic/myUpchar listing before sending -- not confirmed by search.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "amar-dental-clinic",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed consistently across WhatClinic, myUpchar and Bajaj Finserv Health at Badshahpur, Main Sohna Road, Gurgaon, with Dr. Megha Bansal (and separately Dr. Ashutosh Mishra) named as practicing there. Single location, not a chain. No website found. Phone number not retrievable via search -- hidden behind directory 'Show Phone Number' buttons; call via the WhatClinic or myUpchar listing before outreach.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312612214",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:12.214Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312612214",
+        "title": "Conduct initial outreach using tailored Dental Studios pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:12.214Z",
+    "updatedAt": "2026-12-15T05:30:12.214Z"
+  },
+  {
+    "_id": "6b20d0642ec598c4e77ecff3",
+    "id": "crm-web-delhi-ncr-cat-vet-pharma-pet-chikitsa-veterinary-hospital-1797312612290",
+    "businessId": "web-delhi-ncr-cat-vet-pharma-pet-chikitsa-veterinary-hospital",
+    "business": {
+      "id": "web-delhi-ncr-cat-vet-pharma-pet-chikitsa-veterinary-hospital",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Veterinary Clinics",
+      "categoryId": "cat-vet-pharma",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Clinic-2, behind HUDA Shopping Complex, Sector 46, Gurugram, Haryana 122003",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Pet Chikitsa Veterinary Hospital",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-vet-pharma-pet-chikitsa-veterinary-hospital-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Pet Chikitsa Veterinary Hospital Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER before sending -- source text was garbled.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "0124 401 4451",
+      "phoneStatus": "unverified",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "pet-chikitsa-veterinary-hospital",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Practo, ThreeBestRated and PolicyBazaar at Sector 46, Gurugram (behind HUDA Shopping Complex), offering 24/7 emergency care, surgery, ECG, ultrasound and boarding -- single hospital, not a chain. No website found. Phone number from ThreeBestRated (0124 401 4451 / 73030 22201) was garbled in source text -- verify before calling.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312612290",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:30:12.290Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312612290",
+        "title": "Conduct initial outreach using tailored Veterinary Clinics pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:30:12.290Z",
+    "updatedAt": "2026-12-15T05:30:12.290Z"
+  },
+  {
+    "_id": "6b20d17e2ec598c4e77ecff4",
+    "id": "crm-web-delhi-ncr-cat-hospitals-sukhda-hospital-1797312894587",
+    "businessId": "web-delhi-ncr-cat-hospitals-sukhda-hospital",
+    "business": {
+      "id": "web-delhi-ncr-cat-hospitals-sukhda-hospital",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Hospitals & Nursing Homes",
+      "categoryId": "cat-hospitals",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Pataudi Road, Saraswati Enclave, Sector 37, Gurugram, Haryana 122001",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Sukhda Hospital",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-hospitals-sukhda-hospital-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Sukhda Hospital Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "01242373151",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 82,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 22,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "sukhda-hospital",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Bajaj Finserv Health as a 50-bed hospital at Pataudi Road, Saraswati Enclave, Sector 37, Gurugram, OPD hours 9:30am-2pm and 5pm-8pm Mon-Sat, with a direct phone number. No website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 82/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312894587",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:34:54.587Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312894587",
+        "title": "Conduct initial outreach using tailored Hospitals & Nursing Homes pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:34:54.587Z",
+    "updatedAt": "2026-12-15T05:34:54.587Z"
+  },
+  {
+    "_id": "6b20d17e2ec598c4e77ecff5",
+    "id": "crm-web-delhi-ncr-cat-hospitals-vaishnavi-nursing-home-1797312894664",
+    "businessId": "web-delhi-ncr-cat-hospitals-vaishnavi-nursing-home",
+    "business": {
+      "id": "web-delhi-ncr-cat-hospitals-vaishnavi-nursing-home",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Hospitals & Nursing Homes",
+      "categoryId": "cat-hospitals",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "NH-8, near Hero Honda Chowk Flyover, adjacent to Rose Land Public School, Sector 33, Gurgaon, Haryana 122001",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Vaishnavi Nursing Home",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-hospitals-vaishnavi-nursing-home-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Vaishnavi Nursing Home Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "09560177657",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 80,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 20,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "vaishnavi-nursing-home",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Bajaj Finserv Health as a 30-bed hospital at NH-8, near Hero Honda Chowk Flyover, Sector 33, Gurgaon, with hospital/ambulance/emergency phone numbers listed. No website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 80/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312894664",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:34:54.664Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312894664",
+        "title": "Conduct initial outreach using tailored Hospitals & Nursing Homes pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:34:54.664Z",
+    "updatedAt": "2026-12-15T05:34:54.664Z"
+  },
+  {
+    "_id": "6b20d17e2ec598c4e77ecff6",
+    "id": "crm-web-delhi-ncr-cat-hospitals-geeta-nursing-home-1797312894741",
+    "businessId": "web-delhi-ncr-cat-hospitals-geeta-nursing-home",
+    "business": {
+      "id": "web-delhi-ncr-cat-hospitals-geeta-nursing-home",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Hospitals & Nursing Homes",
+      "categoryId": "cat-hospitals",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "3-H, New Colony Road, near State Bank of India, Sector 7, Gurgaon, Haryana 122001",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Geeta Nursing Home",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-hospitals-geeta-nursing-home-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Geeta Nursing Home Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "01244079101",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 80,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 20,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "geeta-nursing-home",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Bajaj Finserv Health and HexaHealth as a 30-bed multi-specialty facility (gynecology, obstetrics, pediatrics) at Sector 7, Gurgaon. Sources show minor PIN code variance (122001 vs 122006) but consistent name, sector and facility type. No website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 80/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312894741",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:34:54.741Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312894741",
+        "title": "Conduct initial outreach using tailored Hospitals & Nursing Homes pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:34:54.741Z",
+    "updatedAt": "2026-12-15T05:34:54.741Z"
+  },
+  {
+    "_id": "6b20d17e2ec598c4e77ecff7",
+    "id": "crm-web-delhi-ncr-cat-diagnostic-labs-labomed-diagnostics-1797312894813",
+    "businessId": "web-delhi-ncr-cat-diagnostic-labs-labomed-diagnostics",
+    "business": {
+      "id": "web-delhi-ncr-cat-diagnostic-labs-labomed-diagnostics",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Diagnostic Labs",
+      "categoryId": "cat-diagnostic-labs",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Shop No. 5, Sikanderpur Bada, Sector 85, near Prem Automobiles, Gurugram, Haryana",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Labomed Diagnostics",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-diagnostic-labs-labomed-diagnostics-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Labomed Diagnostics Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "9654855775",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "labomed-diagnostics",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Bajaj Finserv Health at Shop No. 5, Sikanderpur Bada, Sector 85, near Prem Automobiles, Gurugram, Mon-Sat 8am-6pm, with a direct phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312894813",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:34:54.813Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312894813",
+        "title": "Conduct initial outreach using tailored Diagnostic Labs pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:34:54.813Z",
+    "updatedAt": "2026-12-15T05:34:54.813Z"
+  },
+  {
+    "_id": "6b20d17e2ec598c4e77ecff8",
+    "id": "crm-web-delhi-ncr-cat-diagnostic-labs-bio-tech-path-lab-1797312894889",
+    "businessId": "web-delhi-ncr-cat-diagnostic-labs-bio-tech-path-lab",
+    "business": {
+      "id": "web-delhi-ncr-cat-diagnostic-labs-bio-tech-path-lab",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Diagnostic Labs",
+      "categoryId": "cat-diagnostic-labs",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "B-7/153A, Sector 22, Noida, Uttar Pradesh 201307",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Bio Tech Path Lab",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-diagnostic-labs-bio-tech-path-lab-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Bio Tech Path Lab Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80477 98820",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "bio-tech-path-lab",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Bio Tech Path Lab' at Sector 22, Noida, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312894889",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:34:54.889Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312894889",
+        "title": "Conduct initial outreach using tailored Diagnostic Labs pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:34:54.889Z",
+    "updatedAt": "2026-12-15T05:34:54.889Z"
+  },
+  {
+    "_id": "6b20d17e2ec598c4e77ecff9",
+    "id": "crm-web-delhi-ncr-cat-diagnostic-labs-aashirwad-diagnostics-1797312894964",
+    "businessId": "web-delhi-ncr-cat-diagnostic-labs-aashirwad-diagnostics",
+    "business": {
+      "id": "web-delhi-ncr-cat-diagnostic-labs-aashirwad-diagnostics",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Diagnostic Labs",
+      "categoryId": "cat-diagnostic-labs",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Greater Noida, Gautam Buddha Nagar, Uttar Pradesh",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Aashirwad Diagnostics",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-diagnostic-labs-aashirwad-diagnostics-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Aashirwad Diagnostics Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80477 64386",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "aashirwad-diagnostics",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Aashirwad Diagnostics' in Greater Noida, owner Amit Chauhan, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312894964",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:34:54.964Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312894964",
+        "title": "Conduct initial outreach using tailored Diagnostic Labs pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:34:54.964Z",
+    "updatedAt": "2026-12-15T05:34:54.964Z"
+  },
+  {
+    "_id": "6b20d17f2ec598c4e77ecffa",
+    "id": "crm-web-delhi-ncr-cat-diagnostic-labs-north-western-diagnostics-1797312895037",
+    "businessId": "web-delhi-ncr-cat-diagnostic-labs-north-western-diagnostics",
+    "business": {
+      "id": "web-delhi-ncr-cat-diagnostic-labs-north-western-diagnostics",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Diagnostic Labs",
+      "categoryId": "cat-diagnostic-labs",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Noida, Gautam Buddha Nagar, Uttar Pradesh",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "North Western Diagnostics",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-diagnostic-labs-north-western-diagnostics-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi North Western Diagnostics Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80475 19539",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "north-western-diagnostics",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'North Western Diagnostics' in Noida, contact Ankur Malik, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312895037",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:34:55.037Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312895037",
+        "title": "Conduct initial outreach using tailored Diagnostic Labs pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:34:55.037Z",
+    "updatedAt": "2026-12-15T05:34:55.037Z"
+  },
+  {
+    "_id": "6b20d17f2ec598c4e77ecffb",
+    "id": "crm-web-delhi-ncr-cat-diagnostic-labs-raghav-diagnostic-centre-1797312895109",
+    "businessId": "web-delhi-ncr-cat-diagnostic-labs-raghav-diagnostic-centre",
+    "business": {
+      "id": "web-delhi-ncr-cat-diagnostic-labs-raghav-diagnostic-centre",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Diagnostic Labs",
+      "categoryId": "cat-diagnostic-labs",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "34/21, Khandsa Road, Raj Nagar, Sector 10A, Gurugram, Haryana 122001",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Raghav Diagnostic Centre",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-diagnostic-labs-raghav-diagnostic-centre-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Raghav Diagnostic Centre Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER via the CGHS directory before sending -- not confirmed by search.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 68,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 13,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "raghav-diagnostic-centre",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via two independent CGHS directory listings as a CGHS-empanelled, NABL-accredited diagnostic centre at 34/21, Khandsa Road, Raj Nagar, Sector 10A, Gurugram, open 24 hours. No website found. Phone number not retrievable via search.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 68/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797312895109",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:34:55.109Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797312895109",
+        "title": "Conduct initial outreach using tailored Diagnostic Labs pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:34:55.109Z",
+    "updatedAt": "2026-12-15T05:34:55.109Z"
+  },
+  {
+    "_id": "6b20d42c2ec598c4e77ecffc",
+    "id": "crm-web-delhi-ncr-cat-hospitals-poddar-nursing-home-1797313580201",
+    "businessId": "web-delhi-ncr-cat-hospitals-poddar-nursing-home",
+    "business": {
+      "id": "web-delhi-ncr-cat-hospitals-poddar-nursing-home",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Hospitals & Nursing Homes",
+      "categoryId": "cat-hospitals",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Block J, 62, Hapur Road, Jagdish Nagar, Patel Nagar 1, Ghaziabad, Uttar Pradesh 201001",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Poddar Nursing Home",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-hospitals-poddar-nursing-home-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Poddar Nursing Home Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "01204376785",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 80,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 20,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "poddar-nursing-home",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Bajaj Finserv Health, HexaHealth and Medindia (two independently-sourced phone numbers match: 01204376785) as a 51-bed facility at Patel Nagar 1, Ghaziabad, PM-JAY empanelled, 24-hour ICU/OT. No website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 80/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313580201",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:20.201Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313580201",
+        "title": "Conduct initial outreach using tailored Hospitals & Nursing Homes pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:20.201Z",
+    "updatedAt": "2026-12-15T05:46:20.201Z"
+  },
+  {
+    "_id": "6b20d42c2ec598c4e77ecffd",
+    "id": "crm-web-delhi-ncr-cat-hospitals-raj-nursing-home-1797313580479",
+    "businessId": "web-delhi-ncr-cat-hospitals-raj-nursing-home",
+    "business": {
+      "id": "web-delhi-ncr-cat-hospitals-raj-nursing-home",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Hospitals & Nursing Homes",
+      "categoryId": "cat-hospitals",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Clinic Site-6, Sector 3, Faridabad, Haryana 121004",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Raj Nursing Home",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-hospitals-raj-nursing-home-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Raj Nursing Home Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "9810744602",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 80,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 20,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "raj-nursing-home",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Bajaj Finserv Health and an NABH accreditation certificate (SHCO-2024-0933, valid through 2028) as a 30-bed facility (a unit of Raj Rishik Hospital Pvt. Ltd.) at Sector 3, Faridabad, established 2017, offering gynaecology, orthopaedics, X-ray, USG and MRI. No website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 80/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313580479",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:20.479Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313580479",
+        "title": "Conduct initial outreach using tailored Hospitals & Nursing Homes pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:20.479Z",
+    "updatedAt": "2026-12-15T05:46:20.479Z"
+  },
+  {
+    "_id": "6b20d42c2ec598c4e77ecffe",
+    "id": "crm-web-delhi-ncr-cat-opticians-eye-optical-gallery-1797313580581",
+    "businessId": "web-delhi-ncr-cat-opticians-eye-optical-gallery",
+    "business": {
+      "id": "web-delhi-ncr-cat-opticians-eye-optical-gallery",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Opticians & Eye Care",
+      "categoryId": "cat-opticians-eye",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "F-4, 1st Floor, Vinayak Plaza, Housing Board Colony, Jharsa Road, Sector 15, Gurgaon, Haryana",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Optical Gallery",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-opticians-eye-optical-gallery-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Optical Gallery Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80478 13962",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "optical-gallery",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Optical Gallery' at Sector 15, Gurgaon, proprietor Sandeep Advani, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313580581",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:20.581Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313580581",
+        "title": "Conduct initial outreach using tailored Opticians & Eye Care pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:20.581Z",
+    "updatedAt": "2026-12-15T05:46:20.581Z"
+  },
+  {
+    "_id": "6b20d42c2ec598c4e77ecfff",
+    "id": "crm-web-delhi-ncr-cat-opticians-eye-anant-vision-1797313580735",
+    "businessId": "web-delhi-ncr-cat-opticians-eye-anant-vision",
+    "business": {
+      "id": "web-delhi-ncr-cat-opticians-eye-anant-vision",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Opticians & Eye Care",
+      "categoryId": "cat-opticians-eye",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Shop No. 19, Sector 23 Market, near State Bank of India, Gurgaon, Haryana",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Anant Vision",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-opticians-eye-anant-vision-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Anant Vision Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80482 62280",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "anant-vision",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Anant Vision' at Sector 23, Gurgaon, owner Ajit Kumar Jain, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313580735",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:20.735Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313580735",
+        "title": "Conduct initial outreach using tailored Opticians & Eye Care pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:20.735Z",
+    "updatedAt": "2026-12-15T05:46:20.735Z"
+  },
+  {
+    "_id": "6b20d42c2ec598c4e77ed000",
+    "id": "crm-web-delhi-ncr-cat-opticians-eye-prem-opticians-1797313580888",
+    "businessId": "web-delhi-ncr-cat-opticians-eye-prem-opticians",
+    "business": {
+      "id": "web-delhi-ncr-cat-opticians-eye-prem-opticians",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Opticians & Eye Care",
+      "categoryId": "cat-opticians-eye",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "New Railway Road, near Saraswati Complex, Gurgaon, Haryana",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Prem Opticians",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-opticians-eye-prem-opticians-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Prem Opticians Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80477 98230",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "prem-opticians",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Prem Opticians' on New Railway Road, Gurgaon, owner Dinesh Kathuria, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313580888",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:20.888Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313580888",
+        "title": "Conduct initial outreach using tailored Opticians & Eye Care pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:20.888Z",
+    "updatedAt": "2026-12-15T05:46:20.888Z"
+  },
+  {
+    "_id": "6b20d42d2ec598c4e77ed001",
+    "id": "crm-web-delhi-ncr-cat-physiotherapy-beyond-wellness-physiotherapy-1797313581092",
+    "businessId": "web-delhi-ncr-cat-physiotherapy-beyond-wellness-physiotherapy",
+    "business": {
+      "id": "web-delhi-ncr-cat-physiotherapy-beyond-wellness-physiotherapy",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Physiotherapy Clinics",
+      "categoryId": "cat-physiotherapy",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Indirapuram, Ghaziabad, Uttar Pradesh",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Beyond Wellness Physiotherapy",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-physiotherapy-beyond-wellness-physiotherapy-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Beyond Wellness Physiotherapy Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80476 80306",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "beyond-wellness-physiotherapy",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Beyond Wellness Physiotherapy' in Indirapuram, Ghaziabad (7 years in business, women's health physiotherapy focus), with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313581092",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:21.092Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313581092",
+        "title": "Conduct initial outreach using tailored Physiotherapy Clinics pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:21.092Z",
+    "updatedAt": "2026-12-15T05:46:21.092Z"
+  },
+  {
+    "_id": "6b20d42d2ec598c4e77ed002",
+    "id": "crm-web-delhi-ncr-cat-diagnostic-labs-s-r-diagnostic-centre-1797313581248",
+    "businessId": "web-delhi-ncr-cat-diagnostic-labs-s-r-diagnostic-centre",
+    "business": {
+      "id": "web-delhi-ncr-cat-diagnostic-labs-s-r-diagnostic-centre",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Diagnostic Labs",
+      "categoryId": "cat-diagnostic-labs",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Ghaziabad, Uttar Pradesh",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "S. R. Diagnostic Centre",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-diagnostic-labs-s-r-diagnostic-centre-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi S. R. Diagnostic Centre Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80438 86674",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "s-r-diagnostic-centre",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'S. R. Diagnostic Centre' in Ghaziabad, owner Vivek Kapoor, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313581248",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:21.248Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313581248",
+        "title": "Conduct initial outreach using tailored Diagnostic Labs pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:21.248Z",
+    "updatedAt": "2026-12-15T05:46:21.248Z"
+  },
+  {
+    "_id": "6b20d42d2ec598c4e77ed003",
+    "id": "crm-web-delhi-ncr-cat-hospitals-ballabgarh-nursing-home-1797313581503",
+    "businessId": "web-delhi-ncr-cat-hospitals-ballabgarh-nursing-home",
+    "business": {
+      "id": "web-delhi-ncr-cat-hospitals-ballabgarh-nursing-home",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Hospitals & Nursing Homes",
+      "categoryId": "cat-hospitals",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "64-65 Mukesh Colony, Ballabgarh, Faridabad, Haryana 121004",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Ballabgarh Nursing Home",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-hospitals-ballabgarh-nursing-home-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Ballabgarh Nursing Home Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER before sending -- sources disagree.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "09811044985",
+      "phoneStatus": "unverified",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 68,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 13,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "ballabgarh-nursing-home",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Zurich Kotak cashless-hospital network and Bajaj Finserv Health at 64-65 Mukesh Colony, Ballabgarh, Faridabad -- 25 beds, 2 ICU, General Medicine. Explicitly distinct from the separate B.R. Memorial Hospital at the same colony (checked to avoid mix-up). Sources give conflicting phone numbers (0129-2243872 landline vs 09811044985 emergency contact) -- verify before calling. No website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 68/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313581503",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:21.503Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313581503",
+        "title": "Conduct initial outreach using tailored Hospitals & Nursing Homes pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:21.503Z",
+    "updatedAt": "2026-12-15T05:46:21.503Z"
+  },
+  {
+    "_id": "6b20d42d2ec598c4e77ed004",
+    "id": "crm-web-delhi-ncr-cat-hospitals-gupta-nursing-home-1797313581605",
+    "businessId": "web-delhi-ncr-cat-hospitals-gupta-nursing-home",
+    "business": {
+      "id": "web-delhi-ncr-cat-hospitals-gupta-nursing-home",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Hospitals & Nursing Homes",
+      "categoryId": "cat-hospitals",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "160, Sector 16A, near Capital Bus Stand, Faridabad, Haryana 121002",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Gupta Nursing Home",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-hospitals-gupta-nursing-home-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Gupta Nursing Home Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER before sending -- sources disagree.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "01294076211",
+      "phoneStatus": "unverified",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 68,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 13,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "gupta-nursing-home",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Bajaj Finserv Health at 160, Sector 16A, near Capital Bus Stand, Faridabad -- 12 beds, pediatrics and gynaecology/obstetrics. A separate insurance-network listing gives a different landline (0129-2288) for the same address -- verify which number is current before calling. No website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 68/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313581605",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:21.605Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313581605",
+        "title": "Conduct initial outreach using tailored Hospitals & Nursing Homes pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:21.605Z",
+    "updatedAt": "2026-12-15T05:46:21.605Z"
+  },
+  {
+    "_id": "6b20d42d2ec598c4e77ed005",
+    "id": "crm-web-delhi-ncr-cat-dental-faridabad-dental-care-centre-1797313581748",
+    "businessId": "web-delhi-ncr-cat-dental-faridabad-dental-care-centre",
+    "business": {
+      "id": "web-delhi-ncr-cat-dental-faridabad-dental-care-centre",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Dental Studios",
+      "categoryId": "cat-dental",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "SCF-75, HUDA Shopping Complex, Sector 14, Faridabad, Haryana 121007",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Faridabad Dental Care Centre",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-dental-faridabad-dental-care-centre-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Faridabad Dental Care Centre Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER via the WhatClinic or Drlogy listing before sending.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "faridabad-dental-care-centre",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed consistently across WhatClinic, Drlogy, myUpchar, DocIndia and Practo at SCF-75, HUDA Shopping Complex, Sector 14, Faridabad, with Dr. Abhay Lamba (oral surgeon/implantologist) practicing there. No website found. Phone number not retrievable via search -- hidden behind directory 'Show Phone Number' buttons.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313581748",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:21.748Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313581748",
+        "title": "Conduct initial outreach using tailored Dental Studios pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:21.748Z",
+    "updatedAt": "2026-12-15T05:46:21.748Z"
+  },
+  {
+    "_id": "6b20d42d2ec598c4e77ed006",
+    "id": "crm-web-delhi-ncr-cat-vet-pharma-faridabad-pet-clinic-surgery-centre-1797313581912",
+    "businessId": "web-delhi-ncr-cat-vet-pharma-faridabad-pet-clinic-surgery-centre",
+    "business": {
+      "id": "web-delhi-ncr-cat-vet-pharma-faridabad-pet-clinic-surgery-centre",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Veterinary Clinics",
+      "categoryId": "cat-vet-pharma",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Shop 21-22, Shopping Centre, near ICICI Bank and Ashoka Enclave-1, Sector 35, Faridabad, Haryana 121003",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Faridabad Pet Clinic & Surgery Centre",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-vet-pharma-faridabad-pet-clinic-surgery-centre-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Faridabad Pet Clinic & Surgery Centre Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER via the Drlogy or myUpchar listing before sending.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "faridabad-pet-clinic-surgery-centre",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Drlogy and myUpchar at Sector 35, Faridabad, single-doctor practice (Dr. Manish Kumar Sharma). Distinct from the unrelated Apollo human clinic at the same sector, and from Vetic's Sector 14 branch (a different chain location) -- checked to avoid both mix-ups. No website found. Phone number not retrievable via search.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313581912",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:21.912Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313581912",
+        "title": "Conduct initial outreach using tailored Veterinary Clinics pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:21.912Z",
+    "updatedAt": "2026-12-15T05:46:21.912Z"
+  },
+  {
+    "_id": "6b20d42e2ec598c4e77ed007",
+    "id": "crm-web-delhi-ncr-cat-dental-dr-sawhney-s-dental-clinic-1797313582116",
+    "businessId": "web-delhi-ncr-cat-dental-dr-sawhney-s-dental-clinic",
+    "business": {
+      "id": "web-delhi-ncr-cat-dental-dr-sawhney-s-dental-clinic",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Dental Studios",
+      "categoryId": "cat-dental",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "D39, Ground Floor, Ramprastha Colony, near Hotel Sunshine Park, Chander Nagar, Ghaziabad, Uttar Pradesh 201011",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Dr. Sawhney's Dental Clinic",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-dental-dr-sawhney-s-dental-clinic-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Dr. Sawhney's Dental Clinic Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER via the Drlogy listing before sending.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "dr-sawhney-s-dental-clinic",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Drlogy and DocIndia at Chander Nagar, Ghaziabad, single dentist (Dr. Hemant Sawhney, MDS Oral Medicine and Radiology, established 2010). No website found. Phone number not retrievable via search.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313582116",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:22.116Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313582116",
+        "title": "Conduct initial outreach using tailored Dental Studios pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:22.116Z",
+    "updatedAt": "2026-12-15T05:46:22.116Z"
+  },
+  {
+    "_id": "6b20d42e2ec598c4e77ed008",
+    "id": "crm-web-delhi-ncr-cat-dental-mridul-dental-care-centre-1797313582272",
+    "businessId": "web-delhi-ncr-cat-dental-mridul-dental-care-centre",
+    "business": {
+      "id": "web-delhi-ncr-cat-dental-mridul-dental-care-centre",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Dental Studios",
+      "categoryId": "cat-dental",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "G-2 A-84 Rampuri, opposite Surya Nagar, Surya Nagar, Ghaziabad, Uttar Pradesh 201011",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Mridul Dental Care Centre",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-dental-mridul-dental-care-centre-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Mridul Dental Care Centre Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER AND HOURS before sending -- source listings disagree.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "mridul-dental-care-centre",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Drlogy and myUpchar at Surya Nagar, Ghaziabad, single dentist (Dr. Jyoti Sethi). Listed hours conflict across sources (likely placeholder data) -- verify hours along with phone before contact. No website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313582272",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:46:22.272Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313582272",
+        "title": "Conduct initial outreach using tailored Dental Studios pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:46:22.272Z",
+    "updatedAt": "2026-12-15T05:46:22.272Z"
+  },
+  {
+    "_id": "6b20d5662ec598c4e77ed009",
+    "id": "crm-web-delhi-ncr-cat-opticians-eye-dhawan-optics-1797313894013",
+    "businessId": "web-delhi-ncr-cat-opticians-eye-dhawan-optics",
+    "business": {
+      "id": "web-delhi-ncr-cat-opticians-eye-dhawan-optics",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "high"
+      },
+      "category": "Opticians & Eye Care",
+      "categoryId": "cat-opticians-eye",
+      "claimedGbp": false,
+      "dataConfidence": "high",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "Rohini, New Delhi",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Dhawan Optics",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-opticians-eye-dhawan-optics-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Dhawan Optics Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "+91 80482 04055",
+      "phoneStatus": "available",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 75,
+        "priority": "A",
+        "confidence": "high",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 15,
+          "contactReachability": 15,
+          "marketRelevance": 5
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "dhawan-optics",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "IndiaMart trade listing confirms 'Dhawan Optics' in Rohini, New Delhi, proprietor Sandeep Dhawan, 15 years in business, with a working call-forwarding phone number. No business-owned website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "A",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 75/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313894013",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:51:34.013Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313894013",
+        "title": "Conduct initial outreach using tailored Opticians & Eye Care pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:51:34.013Z",
+    "updatedAt": "2026-12-15T05:51:34.013Z"
+  },
+  {
+    "_id": "6b20d5662ec598c4e77ed00a",
+    "id": "crm-web-delhi-ncr-cat-physiotherapy-pain-free-physiotherapy-chiropractic-clinic-1797313894084",
+    "businessId": "web-delhi-ncr-cat-physiotherapy-pain-free-physiotherapy-chiropractic-clinic",
+    "business": {
+      "id": "web-delhi-ncr-cat-physiotherapy-pain-free-physiotherapy-chiropractic-clinic",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Physiotherapy Clinics",
+      "categoryId": "cat-physiotherapy",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "29-A, Ground Floor, Pocket 2, Sector 6, Dwarka, New Delhi 110075",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Pain Free Physiotherapy & Chiropractic Clinic",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-physiotherapy-pain-free-physiotherapy-chiropractic-clinic-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Pain Free Physiotherapy & Chiropractic Clinic Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. Phone from a single source only -- confirm before relying on it.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "8800299652",
+      "phoneStatus": "unverified",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 70,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 12,
+          "contactReachability": 8,
+          "marketRelevance": 10
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "pain-free-physiotherapy-chiropractic-clinic",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via WhatClinic and b2bco.com at Pocket 2, Sector 6, Dwarka. Phone number (8800299652) comes from a single directory source (b2bco.com) and could not be cross-checked elsewhere. No website found -- the clinic's Issuu publishing profile is not a business site.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 70/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313894084",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:51:34.084Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313894084",
+        "title": "Conduct initial outreach using tailored Physiotherapy Clinics pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:51:34.084Z",
+    "updatedAt": "2026-12-15T05:51:34.084Z"
+  },
+  {
+    "_id": "6b20d5662ec598c4e77ed00b",
+    "id": "crm-web-delhi-ncr-cat-diagnostic-labs-gagan-pathology-imaging-centre-1797313894164",
+    "businessId": "web-delhi-ncr-cat-diagnostic-labs-gagan-pathology-imaging-centre",
+    "business": {
+      "id": "web-delhi-ncr-cat-diagnostic-labs-gagan-pathology-imaging-centre",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Diagnostic Labs",
+      "categoryId": "cat-diagnostic-labs",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "F-26/22, Sector 7, near Ayodhya Chowk, Rohini, New Delhi 110085",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Gagan Pathology & Imaging Centre",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-diagnostic-labs-gagan-pathology-imaging-centre-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Gagan Pathology & Imaging Centre Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER before sending -- sources disagree.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phone": "1127052705",
+      "phoneStatus": "unverified",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 70,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 12,
+          "contactReachability": 8,
+          "marketRelevance": 10
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "gagan-pathology-imaging-centre",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via 1mg, CGHS directory and a doctor profile (Dr. R.K. Garg) as an NABL-accredited, ISO 15189-certified lab at Sector 7, Rohini. Sources give two different phone numbers (1mg: 1127052705; CGHS: 9871557167) -- verify before calling. No website found.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 70/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313894164",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:51:34.164Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313894164",
+        "title": "Conduct initial outreach using tailored Diagnostic Labs pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:51:34.164Z",
+    "updatedAt": "2026-12-15T05:51:34.164Z"
+  },
+  {
+    "_id": "6b20d5662ec598c4e77ed00c",
+    "id": "crm-web-delhi-ncr-cat-dental-shivam-smile-dental-clinic-1797313894234",
+    "businessId": "web-delhi-ncr-cat-dental-shivam-smile-dental-clinic",
+    "business": {
+      "id": "web-delhi-ncr-cat-dental-shivam-smile-dental-clinic",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Dental Studios",
+      "categoryId": "cat-dental",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "#104-105, Agarwal E Mall, Rohini Sector 7, opposite M2k Cinemas, New Delhi 110085",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Shivam Smile Dental Clinic",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-dental-shivam-smile-dental-clinic-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Shivam Smile Dental Clinic Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER via the Drlogy listing before sending.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "shivam-smile-dental-clinic",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Drlogy at Agarwal E Mall, Rohini Sector 7, single dentist (Dr. Neeraj Madan, MDS Periodontology, established 2011). No website found. Phone number not retrievable via search.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313894234",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:51:34.234Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313894234",
+        "title": "Conduct initial outreach using tailored Dental Studios pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:51:34.234Z",
+    "updatedAt": "2026-12-15T05:51:34.234Z"
+  },
+  {
+    "_id": "6b20d5662ec598c4e77ed00d",
+    "id": "crm-web-delhi-ncr-cat-dental-dental-wellness-1797313894304",
+    "businessId": "web-delhi-ncr-cat-dental-dental-wellness",
+    "business": {
+      "id": "web-delhi-ncr-cat-dental-dental-wellness",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Dental Studios",
+      "categoryId": "cat-dental",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "535, 1st Floor, Pocket C8, Sector 8, Madhuban Chowk, near Pitampura Metro, Rohini, New Delhi 110085",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Dental Wellness",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-dental-dental-wellness-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Dental Wellness Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER via the Drlogy listing before sending.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "dental-wellness",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Drlogy, DocIndia and Lybrate at Madhuban Chowk, Rohini Sector 8, single dentist (Dr. Prateek Kumar). No website found. Phone number not retrievable via search.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313894304",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:51:34.304Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313894304",
+        "title": "Conduct initial outreach using tailored Dental Studios pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:51:34.304Z",
+    "updatedAt": "2026-12-15T05:51:34.304Z"
+  },
+  {
+    "_id": "6b20d5662ec598c4e77ed00e",
+    "id": "crm-web-delhi-ncr-cat-dental-s-s-dental-clinic-1797313894376",
+    "businessId": "web-delhi-ncr-cat-dental-s-s-dental-clinic",
+    "business": {
+      "id": "web-delhi-ncr-cat-dental-s-s-dental-clinic",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Dental Studios",
+      "categoryId": "cat-dental",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "#C-10/14, Sector 15, near Vidya Bharti School, Rohini, New Delhi 110085",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Medical & Specialized Care",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "S.S. Dental Clinic",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-dental-s-s-dental-clinic-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi S.S. Dental Clinic Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER via the Drlogy listing before sending.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "s-s-dental-clinic",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via Drlogy, 1mg and Bajaj Finserv Health at Sector 15, Rohini, single dentist (Dr. Sumit Singh Rekhi, BDS). No website found. Phone number not retrievable via search.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313894376",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:51:34.376Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313894376",
+        "title": "Conduct initial outreach using tailored Dental Studios pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:51:34.376Z",
+    "updatedAt": "2026-12-15T05:51:34.376Z"
+  },
+  {
+    "_id": "6b20d5662ec598c4e77ed00f",
+    "id": "crm-web-delhi-ncr-cat-vet-pharma-dr-vinay-chhabra-s-pet-clinic-1797313894447",
+    "businessId": "web-delhi-ncr-cat-vet-pharma-dr-vinay-chhabra-s-pet-clinic",
+    "business": {
+      "id": "web-delhi-ncr-cat-vet-pharma-dr-vinay-chhabra-s-pet-clinic",
+      "audit": {
+        "auditDate": "2026-12-15",
+        "httpStatus": 404,
+        "sslValid": false,
+        "mobileScore": 0,
+        "desktopScore": 0,
+        "seoScore": 0,
+        "hasBookingCta": false,
+        "hasContactForm": false,
+        "hasClickToCall": false,
+        "hasMetaDescription": false,
+        "hasSchemaMarkup": false,
+        "detectedSocials": {},
+        "detectedIssues": [
+          "No business-owned website found via manual directory/registry lookup",
+          "Losing direct inquiries to competitors with an online presence"
+        ],
+        "confidenceLevel": "medium"
+      },
+      "category": "Veterinary Clinics",
+      "categoryId": "cat-vet-pharma",
+      "claimedGbp": false,
+      "dataConfidence": "medium",
+      "dataOrigin": "manual_research_delhi_ncr",
+      "formattedAddress": "E-219, Ground Floor, Lajpat Nagar 1, Delhi",
+      "hasOpeningHours": true,
+      "inCrm": false,
+      "industryGroup": "Pharmaceutical & Healthcare",
+      "lastVerifiedDate": "2026-12-15",
+      "location": {
+        "countryCode": "IN",
+        "countryName": "India",
+        "region": "Delhi NCR",
+        "city": "Delhi NCR",
+        "lat": 0,
+        "lng": 0
+      },
+      "name": "Dr. Vinay Chhabra's Pet Clinic",
+      "opportunities": [
+        {
+          "id": "opp-web-delhi-ncr-cat-vet-pharma-dr-vinay-chhabra-s-pet-clinic-web-dev",
+          "serviceType": "website_development",
+          "title": "Modern High-Converting Website Development",
+          "severity": "critical",
+          "evidence": "Source verified: no business-owned website found during manual lookup.",
+          "recommendedPitch": "Hi Dr. Vinay Chhabra's Pet Clinic Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. VERIFY PHONE NUMBER via the DocIndia listing before sending.",
+          "estimatedValueUsd": 1800,
+          "estimatedValueInr": 65000
+        }
+      ],
+      "phoneStatus": "not_listed",
+      "photosCount": 0,
+      "profileCompleteness": 55,
+      "rating": 0,
+      "reviewCount": 0,
+      "score": {
+        "totalScore": 65,
+        "priority": "B",
+        "confidence": "medium",
+        "factors": {
+          "digitalGapSeverity": 40,
+          "commercialPotential": 10,
+          "contactReachability": 0,
+          "marketRelevance": 15
+        },
+        "recommendation": "Promising business opportunity requiring verification."
+      },
+      "sourceId": "dr-vinay-chhabra-s-pet-clinic",
+      "sourceProvider": "web_directory",
+      "verificationEvidence": "Confirmed via DocIndia at Lajpat Nagar 1, single veterinarian (Dr. Vinay Chhabra, BVMS, graduated 1994 CCS HAU Hisar). No website found. Phone number not retrievable via search.",
+      "verifiedWebsiteStatus": "uncertain",
+      "websiteStatus": "not_listed"
+    },
+    "stage": "ready_for_outreach",
+    "priority": "B",
+    "estimatedDealValue": 1800,
+    "currency": "USD",
+    "servicePitched": "website_development",
+    "assignedTo": "Vikram Sethi (Senior BD)",
+    "notes": [
+      "Discovered via Ad Grow BD Global Intelligence. Opportunity score: 65/100."
+    ],
+    "activities": [
+      {
+        "id": "act-1797313894447",
+        "type": "stage_change",
+        "description": "Prospect qualified and imported into CRM under stage \"ready_for_outreach\".",
+        "date": "2026-12-15T05:51:34.447Z",
+        "author": "System Agent"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1797313894447",
+        "title": "Conduct initial outreach using tailored Veterinary Clinics pitch draft",
+        "dueDate": "2026-12-16",
+        "completed": false,
+        "priority": "high"
+      }
+    ],
+    "createdAt": "2026-12-15T05:51:34.447Z",
+    "updatedAt": "2026-12-15T05:51:34.447Z"
+  }
+]
