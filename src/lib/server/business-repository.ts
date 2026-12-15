@@ -1,12 +1,9 @@
-import { getDb } from '@/lib/db/mongodb';
 import { Business } from '@/types';
-import { normalizeStoredBusiness } from '@/lib/server/business-normalizer';
+import delhiNcrLeads from '@/data/delhi-ncr-leads.json';
 
-const COLLECTION = 'businesses';
-
+// Reads the saved business list from a bundled JSON file instead of MongoDB, so the
+// discovery table works on any deployment (e.g. Vercel) without a database connection
+// configured. Re-export this file whenever the underlying lead data changes.
 export async function getAllBusinesses(): Promise<Business[]> {
-  const db = await getDb();
-  const col = db.collection<Business>(COLLECTION);
-  const stored = await col.find({}, { projection: { _id: 0 } }).toArray();
-  return stored.map((business) => normalizeStoredBusiness(business as Record<string, any>));
+  return delhiNcrLeads as unknown as Business[];
 }
