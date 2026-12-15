@@ -115,6 +115,8 @@
       "lng": 0
     },
     "name": "Vaishnavi Nursing Home",
+    "website": "https://www.vaishnavinursinghome.in/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-hospitals-vaishnavi-nursing-home-web-dev",
@@ -148,8 +150,7 @@
     "sourceId": "vaishnavi-nursing-home",
     "sourceProvider": "web_directory",
     "verificationEvidence": "Confirmed via Bajaj Finserv Health as a 30-bed hospital at NH-8, near Hero Honda Chowk Flyover, Sector 33, Gurgaon, with hospital/ambulance/emergency phone numbers listed. No website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-hospitals-geeta-nursing-home",
@@ -191,6 +192,8 @@
       "lng": 0
     },
     "name": "Geeta Nursing Home",
+    "website": "https://geetanursinghome.com/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-hospitals-geeta-nursing-home-web-dev",
@@ -224,8 +227,7 @@
     "sourceId": "geeta-nursing-home",
     "sourceProvider": "web_directory",
     "verificationEvidence": "Confirmed via Bajaj Finserv Health and HexaHealth as a 30-bed multi-specialty facility (gynecology, obstetrics, pediatrics) at Sector 7, Gurgaon. Sources show minor PIN code variance (122001 vs 122006) but consistent name, sector and facility type. No website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-hospitals-poddar-nursing-home",
@@ -267,6 +269,8 @@
       "lng": 0
     },
     "name": "Poddar Nursing Home",
+    "website": "https://www.poddarnursinghome.com/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-hospitals-poddar-nursing-home-web-dev",
@@ -300,8 +304,7 @@
     "sourceId": "poddar-nursing-home",
     "sourceProvider": "web_directory",
     "verificationEvidence": "Confirmed via Bajaj Finserv Health, HexaHealth and Medindia (two independently-sourced phone numbers match: 01204376785) as a 51-bed facility at Patel Nagar 1, Ghaziabad, PM-JAY empanelled, 24-hour ICU/OT. No website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-hospitals-raj-nursing-home",
@@ -343,6 +346,8 @@
       "lng": 0
     },
     "name": "Raj Nursing Home",
+    "website": "https://www.rnhhis.com/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-hospitals-raj-nursing-home-web-dev",
@@ -376,8 +381,7 @@
     "sourceId": "raj-nursing-home",
     "sourceProvider": "web_directory",
     "verificationEvidence": "Confirmed via Bajaj Finserv Health and an NABH accreditation certificate (SHCO-2024-0933, valid through 2028) as a 30-bed facility (a unit of Raj Rishik Hospital Pvt. Ltd.) at Sector 3, Faridabad, established 2017, offering gynaecology, orthopaedics, X-ray, USG and MRI. No website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-opticians-eye-foursight-opticians",
@@ -419,6 +423,8 @@
       "lng": 0
     },
     "name": "Foursight Opticians",
+    "website": "https://www.foursightopticians.com/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-opticians-eye-foursight-opticians-web-dev",
@@ -452,8 +458,7 @@
     "sourceId": "foursight-opticians",
     "sourceProvider": "web_directory",
     "verificationEvidence": "WorldOrgs directory lists 'Foursight Opticians' at J-35 Sector 18, Noida with a 4.7 rating from 22 reviews and a confirmed phone number. No business-owned website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-opticians-eye-perfect-vision-eye-care-centre-and-optical",
@@ -723,6 +728,8 @@
       "lng": 0
     },
     "name": "Katyal Optics",
+    "website": "http://www.katyaloptics.com/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-opticians-eye-katyal-optics-web-dev",
@@ -756,84 +763,7 @@
     "sourceId": "katyal-optics",
     "sourceProvider": "web_directory",
     "verificationEvidence": "IndiaMart trade listing confirms 'Katyal Optics' at Sector 12, Noida, with a working call-forwarding phone number. No business-owned website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
-  },
-  {
-    "id": "web-delhi-ncr-cat-physiotherapy-korec-physiocare",
-    "audit": {
-      "auditDate": "2026-12-15",
-      "httpStatus": 404,
-      "sslValid": false,
-      "mobileScore": 0,
-      "desktopScore": 0,
-      "seoScore": 0,
-      "hasBookingCta": false,
-      "hasContactForm": false,
-      "hasClickToCall": false,
-      "hasMetaDescription": false,
-      "hasSchemaMarkup": false,
-      "detectedSocials": {},
-      "detectedIssues": [
-        "No business-owned website found via manual directory/registry lookup",
-        "Losing direct inquiries to competitors with an online presence"
-      ],
-      "confidenceLevel": "high"
-    },
-    "category": "Physiotherapy Clinics",
-    "categoryId": "cat-physiotherapy",
-    "claimedGbp": false,
-    "dataConfidence": "high",
-    "dataOrigin": "manual_research_delhi_ncr",
-    "formattedAddress": "Gurgaon, Gurugram, Haryana",
-    "hasOpeningHours": true,
-    "inCrm": false,
-    "industryGroup": "Medical & Specialized Care",
-    "lastVerifiedDate": "2026-12-15",
-    "location": {
-      "countryCode": "IN",
-      "countryName": "India",
-      "region": "Delhi NCR",
-      "city": "Delhi NCR",
-      "lat": 0,
-      "lng": 0
-    },
-    "name": "Korec Physiocare",
-    "opportunities": [
-      {
-        "id": "opp-web-delhi-ncr-cat-physiotherapy-korec-physiocare-web-dev",
-        "serviceType": "website_development",
-        "title": "Modern High-Converting Website Development",
-        "severity": "critical",
-        "evidence": "Source verified: no business-owned website found during manual lookup.",
-        "recommendedPitch": "Hi Korec Physiocare Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
-        "estimatedValueUsd": 1800,
-        "estimatedValueInr": 65000
-      }
-    ],
-    "phone": "+91 80476 77134",
-    "phoneStatus": "available",
-    "photosCount": 0,
-    "profileCompleteness": 55,
-    "rating": 0,
-    "reviewCount": 0,
-    "score": {
-      "totalScore": 75,
-      "priority": "A",
-      "confidence": "high",
-      "factors": {
-        "digitalGapSeverity": 40,
-        "commercialPotential": 15,
-        "contactReachability": 15,
-        "marketRelevance": 5
-      },
-      "recommendation": "Promising business opportunity requiring verification."
-    },
-    "sourceId": "korec-physiocare",
-    "sourceProvider": "web_directory",
-    "verificationEvidence": "IndiaMart trade listing confirms 'Korec Physiocare' in Gurgaon, owner Debanjan Mondal, with a working call-forwarding phone number. No business-owned website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-physiotherapy-physio-ergo-health-care",
@@ -908,82 +838,6 @@
     "sourceId": "physio-ergo-health-care",
     "sourceProvider": "web_directory",
     "verificationEvidence": "IndiaMart trade listing confirms 'Physio Ergo Health Care' in Gurgaon, proprietor Deepankar Das, with a working call-forwarding phone number. No business-owned website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
-  },
-  {
-    "id": "web-delhi-ncr-cat-physiotherapy-pal-physiotherapy",
-    "audit": {
-      "auditDate": "2026-12-15",
-      "httpStatus": 404,
-      "sslValid": false,
-      "mobileScore": 0,
-      "desktopScore": 0,
-      "seoScore": 0,
-      "hasBookingCta": false,
-      "hasContactForm": false,
-      "hasClickToCall": false,
-      "hasMetaDescription": false,
-      "hasSchemaMarkup": false,
-      "detectedSocials": {},
-      "detectedIssues": [
-        "No business-owned website found via manual directory/registry lookup",
-        "Losing direct inquiries to competitors with an online presence"
-      ],
-      "confidenceLevel": "high"
-    },
-    "category": "Physiotherapy Clinics",
-    "categoryId": "cat-physiotherapy",
-    "claimedGbp": false,
-    "dataConfidence": "high",
-    "dataOrigin": "manual_research_delhi_ncr",
-    "formattedAddress": "Gurgaon, Gurugram, Haryana",
-    "hasOpeningHours": true,
-    "inCrm": false,
-    "industryGroup": "Medical & Specialized Care",
-    "lastVerifiedDate": "2026-12-15",
-    "location": {
-      "countryCode": "IN",
-      "countryName": "India",
-      "region": "Delhi NCR",
-      "city": "Delhi NCR",
-      "lat": 0,
-      "lng": 0
-    },
-    "name": "Pal Physiotherapy",
-    "opportunities": [
-      {
-        "id": "opp-web-delhi-ncr-cat-physiotherapy-pal-physiotherapy-web-dev",
-        "serviceType": "website_development",
-        "title": "Modern High-Converting Website Development",
-        "severity": "critical",
-        "evidence": "Source verified: no business-owned website found during manual lookup.",
-        "recommendedPitch": "Hi Pal Physiotherapy Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one.",
-        "estimatedValueUsd": 1800,
-        "estimatedValueInr": 65000
-      }
-    ],
-    "phone": "+91 80438 92878",
-    "phoneStatus": "available",
-    "photosCount": 0,
-    "profileCompleteness": 55,
-    "rating": 0,
-    "reviewCount": 0,
-    "score": {
-      "totalScore": 75,
-      "priority": "A",
-      "confidence": "high",
-      "factors": {
-        "digitalGapSeverity": 40,
-        "commercialPotential": 15,
-        "contactReachability": 15,
-        "marketRelevance": 5
-      },
-      "recommendation": "Promising business opportunity requiring verification."
-    },
-    "sourceId": "pal-physiotherapy",
-    "sourceProvider": "web_directory",
-    "verificationEvidence": "IndiaMart trade listing confirms 'Pal Physiotherapy' in Gurgaon, proprietor Rajesh Pal, with a working call-forwarding phone number. No business-owned website found.",
     "verifiedWebsiteStatus": "uncertain",
     "websiteStatus": "not_listed"
   },
@@ -1331,6 +1185,8 @@
       "lng": 0
     },
     "name": "Optical Gallery",
+    "website": "https://opticalgallery.co.in/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-opticians-eye-optical-gallery-web-dev",
@@ -1364,8 +1220,7 @@
     "sourceId": "optical-gallery",
     "sourceProvider": "web_directory",
     "verificationEvidence": "IndiaMart trade listing confirms 'Optical Gallery' at Sector 15, Gurgaon, proprietor Sandeep Advani, with a working call-forwarding phone number. No business-owned website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-opticians-eye-anant-vision",
@@ -1559,6 +1414,8 @@
       "lng": 0
     },
     "name": "Beyond Wellness Physiotherapy",
+    "website": "http://www.physiocentre.in/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-physiotherapy-beyond-wellness-physiotherapy-web-dev",
@@ -1592,8 +1449,7 @@
     "sourceId": "beyond-wellness-physiotherapy",
     "sourceProvider": "web_directory",
     "verificationEvidence": "IndiaMart trade listing confirms 'Beyond Wellness Physiotherapy' in Indirapuram, Ghaziabad (7 years in business, women's health physiotherapy focus), with a working call-forwarding phone number. No business-owned website found.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-diagnostic-labs-s-r-diagnostic-centre",
@@ -1748,82 +1604,6 @@
     "websiteStatus": "not_listed"
   },
   {
-    "id": "web-delhi-ncr-cat-physiotherapy-pain-free-physiotherapy-chiropractic-clinic",
-    "audit": {
-      "auditDate": "2026-12-15",
-      "httpStatus": 404,
-      "sslValid": false,
-      "mobileScore": 0,
-      "desktopScore": 0,
-      "seoScore": 0,
-      "hasBookingCta": false,
-      "hasContactForm": false,
-      "hasClickToCall": false,
-      "hasMetaDescription": false,
-      "hasSchemaMarkup": false,
-      "detectedSocials": {},
-      "detectedIssues": [
-        "No business-owned website found via manual directory/registry lookup",
-        "Losing direct inquiries to competitors with an online presence"
-      ],
-      "confidenceLevel": "medium"
-    },
-    "category": "Physiotherapy Clinics",
-    "categoryId": "cat-physiotherapy",
-    "claimedGbp": false,
-    "dataConfidence": "medium",
-    "dataOrigin": "manual_research_delhi_ncr",
-    "formattedAddress": "29-A, Ground Floor, Pocket 2, Sector 6, Dwarka, New Delhi 110075",
-    "hasOpeningHours": true,
-    "inCrm": false,
-    "industryGroup": "Medical & Specialized Care",
-    "lastVerifiedDate": "2026-12-15",
-    "location": {
-      "countryCode": "IN",
-      "countryName": "India",
-      "region": "Delhi NCR",
-      "city": "Delhi NCR",
-      "lat": 0,
-      "lng": 0
-    },
-    "name": "Pain Free Physiotherapy & Chiropractic Clinic",
-    "opportunities": [
-      {
-        "id": "opp-web-delhi-ncr-cat-physiotherapy-pain-free-physiotherapy-chiropractic-clinic-web-dev",
-        "serviceType": "website_development",
-        "title": "Modern High-Converting Website Development",
-        "severity": "critical",
-        "evidence": "Source verified: no business-owned website found during manual lookup.",
-        "recommendedPitch": "Hi Pain Free Physiotherapy & Chiropractic Clinic Team, we found your listing but no website connected. You are losing direct inquiries to competitors who have one. Phone from a single source only -- confirm before relying on it.",
-        "estimatedValueUsd": 1800,
-        "estimatedValueInr": 65000
-      }
-    ],
-    "phone": "8800299652",
-    "phoneStatus": "unverified",
-    "photosCount": 0,
-    "profileCompleteness": 55,
-    "rating": 0,
-    "reviewCount": 0,
-    "score": {
-      "totalScore": 70,
-      "priority": "B",
-      "confidence": "medium",
-      "factors": {
-        "digitalGapSeverity": 40,
-        "commercialPotential": 12,
-        "contactReachability": 8,
-        "marketRelevance": 10
-      },
-      "recommendation": "Promising business opportunity requiring verification."
-    },
-    "sourceId": "pain-free-physiotherapy-chiropractic-clinic",
-    "sourceProvider": "web_directory",
-    "verificationEvidence": "Confirmed via WhatClinic and b2bco.com at Pocket 2, Sector 6, Dwarka. Phone number (8800299652) comes from a single directory source (b2bco.com) and could not be cross-checked elsewhere. No website found -- the clinic's Issuu publishing profile is not a business site.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
-  },
-  {
     "id": "web-delhi-ncr-cat-diagnostic-labs-gagan-pathology-imaging-centre",
     "audit": {
       "auditDate": "2026-12-15",
@@ -1939,6 +1719,8 @@
       "lng": 0
     },
     "name": "Raghav Diagnostic Centre",
+    "website": "https://www.raghavdiagnostic.org/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-diagnostic-labs-raghav-diagnostic-centre-web-dev",
@@ -1971,8 +1753,7 @@
     "sourceId": "raghav-diagnostic-centre",
     "sourceProvider": "web_directory",
     "verificationEvidence": "Confirmed via two independent CGHS directory listings as a CGHS-empanelled, NABL-accredited diagnostic centre at 34/21, Khandsa Road, Raj Nagar, Sector 10A, Gurugram, open 24 hours. No website found. Phone number not retrievable via search.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-hospitals-ballabgarh-nursing-home",
@@ -2241,6 +2022,8 @@
       "lng": 0
     },
     "name": "Pet Chikitsa Veterinary Hospital",
+    "website": "http://www.petchikitsa.com/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-vet-pharma-pet-chikitsa-veterinary-hospital-web-dev",
@@ -2274,8 +2057,7 @@
     "sourceId": "pet-chikitsa-veterinary-hospital",
     "sourceProvider": "web_directory",
     "verificationEvidence": "Confirmed via Practo, ThreeBestRated and PolicyBazaar at Sector 46, Gurugram (behind HUDA Shopping Complex), offering 24/7 emergency care, surgery, ECG, ultrasound and boarding -- single hospital, not a chain. No website found. Phone number from ThreeBestRated (0124 401 4451 / 73030 22201) was garbled in source text -- verify before calling.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-dental-faridabad-dental-care-centre",
@@ -2692,6 +2474,8 @@
       "lng": 0
     },
     "name": "Dental Wellness",
+    "website": "https://www.dentalwellness.in/",
+    "websiteStatus": "not_listed",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-dental-dental-wellness-web-dev",
@@ -2724,8 +2508,7 @@
     "sourceId": "dental-wellness",
     "sourceProvider": "web_directory",
     "verificationEvidence": "Confirmed via Drlogy, DocIndia and Lybrate at Madhuban Chowk, Rohini Sector 8, single dentist (Dr. Prateek Kumar). No website found. Phone number not retrievable via search.",
-    "verifiedWebsiteStatus": "uncertain",
-    "websiteStatus": "not_listed"
+    "verifiedWebsiteStatus": "uncertain"
   },
   {
     "id": "web-delhi-ncr-cat-dental-s-s-dental-clinic",
