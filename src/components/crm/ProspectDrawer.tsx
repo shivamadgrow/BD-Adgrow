@@ -15,6 +15,11 @@ import {
   User,
   DollarSign,
   Tag,
+  PhoneOff,
+  PhoneCall,
+  ThumbsUp,
+  ThumbsDown,
+  MessageSquare,
 } from 'lucide-react';
 
 interface ProspectDrawerProps {
@@ -64,6 +69,44 @@ export const ProspectDrawer: React.FC<ProspectDrawerProps> = ({
     onAddNote(prospect.id, newNoteText.trim());
     setNewNoteText('');
   };
+
+  const logOutreach = (note: string, nextStage?: PipelineStage) => {
+    onAddNote(prospect.id, note);
+    if (nextStage) onUpdateStage(prospect.id, nextStage);
+  };
+
+  const now = () => new Date().toLocaleString();
+
+  const quickLogActions: { label: string; icon: React.ReactNode; note: string; stage?: PipelineStage }[] = [
+    {
+      label: 'No Answer',
+      icon: <PhoneOff className="w-3.5 h-3.5 text-slate-500" />,
+      note: `Called ${now()} — no answer. Will retry.`,
+    },
+    {
+      label: 'Left Voicemail',
+      icon: <PhoneCall className="w-3.5 h-3.5 text-slate-500" />,
+      note: `Called ${now()} — left voicemail.`,
+    },
+    {
+      label: 'WhatsApp Sent',
+      icon: <MessageSquare className="w-3.5 h-3.5 text-teal-600" />,
+      note: `WhatsApp pitch sent ${now()}.`,
+      stage: 'contacted',
+    },
+    {
+      label: 'Spoke — Interested',
+      icon: <ThumbsUp className="w-3.5 h-3.5 text-emerald-600" />,
+      note: `Called ${now()} — spoke with contact, interested in hearing more.`,
+      stage: 'interested',
+    },
+    {
+      label: 'Spoke — Not Interested',
+      icon: <ThumbsDown className="w-3.5 h-3.5 text-rose-600" />,
+      note: `Called ${now()} — spoke with contact, not interested.`,
+      stage: 'not_a_fit',
+    },
+  ];
 
   return (
     <Modal
@@ -193,6 +236,21 @@ export const ProspectDrawer: React.FC<ProspectDrawerProps> = ({
           <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700 mb-3">
             Interaction Log & Internal Notes
           </h4>
+
+          {/* Quick Outreach Log Buttons */}
+          <div className="flex flex-wrap gap-2 mb-3">
+            {quickLogActions.map((action) => (
+              <button
+                key={action.label}
+                type="button"
+                onClick={() => logOutreach(action.note, action.stage)}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors"
+              >
+                {action.icon}
+                {action.label}
+              </button>
+            ))}
+          </div>
 
           {/* New Note Form */}
           <form onSubmit={handleAddNoteSubmit} className="flex gap-2 mb-4">
