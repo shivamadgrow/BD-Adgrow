@@ -3,7 +3,9 @@ import { Business, LeadScoreBreakdown } from '@/types';
 type StoredBusiness = Record<string, any>;
 
 function normalizeWebsiteStatus(value: string | undefined): Business['websiteStatus'] {
-  if (value === 'verified_present') return 'verified_present';
+  if (value === 'verified_present' || value === 'has_website' || value === 'website_exists') {
+    return 'verified_present';
+  }
   if (value === 'not_listed_in_source' || value === 'not_listed') return 'not_listed';
   if (value === 'not_found') return 'not_found';
   return value as Business['websiteStatus'] || 'unknown';
