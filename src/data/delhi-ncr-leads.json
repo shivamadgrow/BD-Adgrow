@@ -116,7 +116,7 @@
     },
     "name": "Vaishnavi Nursing Home",
     "website": "https://www.vaishnavinursinghome.in/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-hospitals-vaishnavi-nursing-home-web-dev",
@@ -193,7 +193,7 @@
     },
     "name": "Geeta Nursing Home",
     "website": "https://geetanursinghome.com/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-hospitals-geeta-nursing-home-web-dev",
@@ -270,7 +270,7 @@
     },
     "name": "Poddar Nursing Home",
     "website": "https://www.poddarnursinghome.com/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-hospitals-poddar-nursing-home-web-dev",
@@ -347,7 +347,7 @@
     },
     "name": "Raj Nursing Home",
     "website": "https://www.rnhhis.com/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-hospitals-raj-nursing-home-web-dev",
@@ -424,7 +424,7 @@
     },
     "name": "Foursight Opticians",
     "website": "https://www.foursightopticians.com/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-opticians-eye-foursight-opticians-web-dev",
@@ -729,7 +729,7 @@
     },
     "name": "Katyal Optics",
     "website": "http://www.katyaloptics.com/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-opticians-eye-katyal-optics-web-dev",
@@ -1186,7 +1186,7 @@
     },
     "name": "Optical Gallery",
     "website": "https://opticalgallery.co.in/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-opticians-eye-optical-gallery-web-dev",
@@ -1415,7 +1415,7 @@
     },
     "name": "Beyond Wellness Physiotherapy",
     "website": "http://www.physiocentre.in/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-physiotherapy-beyond-wellness-physiotherapy-web-dev",
@@ -1720,7 +1720,7 @@
     },
     "name": "Raghav Diagnostic Centre",
     "website": "https://www.raghavdiagnostic.org/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-diagnostic-labs-raghav-diagnostic-centre-web-dev",
@@ -2023,7 +2023,7 @@
     },
     "name": "Pet Chikitsa Veterinary Hospital",
     "website": "http://www.petchikitsa.com/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-vet-pharma-pet-chikitsa-veterinary-hospital-web-dev",
@@ -2475,7 +2475,7 @@
     },
     "name": "Dental Wellness",
     "website": "https://www.dentalwellness.in/",
-    "websiteStatus": "not_listed",
+    "websiteStatus": "has_website",
     "opportunities": [
       {
         "id": "opp-web-delhi-ncr-cat-dental-dental-wellness-web-dev",
