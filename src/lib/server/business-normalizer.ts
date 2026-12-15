@@ -1,4 +1,5 @@
 import { Business, LeadScoreBreakdown } from '@/types';
+import { webResearchReviewByName } from '@/lib/research-review';
 
 type StoredBusiness = Record<string, any>;
 
@@ -96,6 +97,7 @@ export function normalizeStoredBusiness(stored: StoredBusiness): Business {
     photosCount: stored.photosCount || 0,
     hasOpeningHours: stored.hasOpeningHours ?? true,
     claimedGbp: stored.claimedGbp ?? false,
+    webResearchReview: stored.webResearchReview || webResearchReviewByName[stored.name],
   };
 
   return {

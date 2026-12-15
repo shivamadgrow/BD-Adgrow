@@ -88,6 +88,21 @@ export interface WebsiteAudit {
   confidenceLevel: 'high' | 'medium' | 'low';
 }
 
+export type WebResearchReviewStatus =
+  | 'same_business_no_site'
+  | 'possible_related'
+  | 'different_business'
+  | 'no_reliable_match'
+  | 'closed_or_uncertain';
+
+export interface WebResearchReview {
+  reviewedAt: string;
+  status: WebResearchReviewStatus;
+  summary: string;
+  websiteDecision: string;
+  sources?: { label: string; url: string }[];
+}
+
 export interface OpportunityFinding {
   id: string;
   serviceType: ServiceType;
@@ -135,6 +150,7 @@ export interface Business {
   hasOpeningHours: boolean;
   claimedGbp: boolean;
   audit?: WebsiteAudit;
+  webResearchReview?: WebResearchReview;
   opportunities: OpportunityFinding[];
   score: LeadScoreBreakdown;
   lastVerifiedDate: string;

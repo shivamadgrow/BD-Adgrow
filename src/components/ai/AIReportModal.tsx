@@ -18,6 +18,8 @@ import {
   Target,
   FileText,
   Plus,
+  SearchCheck,
+  ExternalLink,
 } from 'lucide-react';
 
 interface AIReportModalProps {
@@ -102,6 +104,52 @@ export const AIReportModal: React.FC<AIReportModalProps> = ({
             <div className="text-2xl font-black text-amber-400">{business.score.totalScore}/100</div>
           </div>
         </div>
+
+        {business.webResearchReview && (
+          <div className="p-4 rounded-xl border border-indigo-200 bg-indigo-50/60">
+            <div className="flex items-start justify-between gap-3 flex-wrap">
+              <div className="flex items-start gap-2">
+                <SearchCheck className="w-4 h-4 text-indigo-600 mt-0.5 shrink-0" />
+                <div>
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-indigo-900">
+                    Web research completed
+                  </h4>
+                  <p className="text-[11px] text-indigo-700 mt-0.5">
+                    Reviewed {business.webResearchReview.reviewedAt} • branch and website identity check
+                  </p>
+                </div>
+              </div>
+              <Badge variant="custom">
+                {business.webResearchReview.status === 'same_business_no_site' && 'Same business • no site confirmed'}
+                {business.webResearchReview.status === 'possible_related' && 'Possible related business'}
+                {business.webResearchReview.status === 'different_business' && 'Different business'}
+                {business.webResearchReview.status === 'no_reliable_match' && 'No reliable match'}
+                {business.webResearchReview.status === 'closed_or_uncertain' && 'Closed or uncertain'}
+              </Badge>
+            </div>
+            <p className="text-xs text-slate-700 mt-3">{business.webResearchReview.summary}</p>
+            <div className="mt-3 px-3 py-2 rounded-lg bg-white/80 border border-indigo-100 text-xs text-slate-700">
+              <span className="font-semibold text-slate-900">CRM decision:</span>{' '}
+              {business.webResearchReview.websiteDecision}
+            </div>
+            {business.webResearchReview.sources?.length ? (
+              <div className="flex flex-wrap gap-2 mt-3">
+                {business.webResearchReview.sources.map((source) => (
+                  <a
+                    key={source.url}
+                    href={source.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-700 hover:text-indigo-900 hover:underline"
+                  >
+                    <ExternalLink className="w-3 h-3" />
+                    {source.label}
+                  </a>
+                ))}
+              </div>
+            ) : null}
+          </div>
+        )}
 
         {/* Section 1: Verified Observations vs Inferences */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
